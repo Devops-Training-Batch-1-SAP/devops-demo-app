@@ -8,7 +8,7 @@ public class HelloController {
 
     @GetMapping("/")
     public String hello() {
-        return "Hello from Nandini This is a devops demo";
+        return "Hello world!";
     }
 
     @GetMapping("/health")
